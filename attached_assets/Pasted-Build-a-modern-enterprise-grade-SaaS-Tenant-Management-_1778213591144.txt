@@ -1,0 +1,392 @@
+Build a modern, enterprise-grade SaaS Tenant Management System (TMS) UI using Next.js 15 App Router, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, Recharts, Lucide React icons, React Hook Form, and Zustand for state management.
+The UI should feel similar to premium enterprise SaaS products like Atlassian Admin Console, Azure Portal, Stripe Dashboard, Clerk, Auth0, and Vercel.
+The design must be extremely modern, responsive, clean, elegant, minimal, and professional with:
+* Smooth animations
+* Glassmorphism where needed
+* Soft shadows
+* Rounded 2xl cards
+* Modern gradients
+* Hover transitions
+* Proper spacing and alignment
+* Beautiful typography
+* Fully responsive desktop/tablet/mobile layouts
+* Dark mode support
+* Sidebar + topbar enterprise layout
+* Reusable component architecture
+* Production-quality folder structure
+Use:
+* Tailwind CSS
+* shadcn/ui
+* Lucide React icons
+* Framer Motion animations
+* Recharts for analytics charts
+* TanStack Table for data tables
+* React Hook Form + Zod validation
+* Zustand for global state
+* Mock JSON data
+* Next.js Server Components where appropriate
+
+PROJECT FOLDER STRUCTURE: 
+Use a scalable enterprise folder structure:
+src/
+├── app/
+│    ├── dashboard/
+│    ├── tenants/
+│    ├── modules/
+│    ├── plans/
+│    ├── admin-users/
+│    ├── audit-logs/
+│    ├── layout.tsx
+│    └── page.tsx
+│
+├── components/
+│    ├── layout/
+│    ├── dashboard/
+│    ├── tenants/
+│    ├── modules/
+│    ├── plans/
+│    ├── admin-users/
+│    ├── audit-logs/
+│    ├── charts/
+│    ├── tables/
+│    ├── dialogs/
+│    ├── forms/
+│    ├── ui/
+│    └── common/
+│
+├── lib/
+│    ├── utils/
+│    ├── hooks/
+│    ├── constants/
+│    ├── mock-data/
+│    └── validations/
+│
+├── store/
+│
+├── types/
+│
+└── styles/
+
+====================================
+GLOBAL LAYOUT
+=============
+
+Create a professional enterprise admin layout with:
+1. Left side logo section:
+   * Logo icon
+   * Caption: “MPORTO TMS”
+   * Premium typography
+2. Top navigation bar tabs:
+   * Dashboard
+   * Tenants
+   * Modules
+   * Plans
+   * Admin Users
+   * Audit Logs
+3. Right corner:
+   * Notification icon
+   * Theme toggle
+   * Profile avatar dropdown
+4. Layout behavior:
+   * Sticky top navbar
+   * Smooth transitions
+   * Active tab highlighting
+   * Responsive collapse on mobile
+   * Elegant hover effects
+   * Breadcrumb support
+Use premium colors:
+* Slate
+* Indigo
+* Violet
+* Cyan
+* Emerald accents
+====================================
+DASHBOARD PAGE
+==============
+Create an enterprise analytics dashboard.
+Display KPI cards:
+* Total Tenants
+* Active Tenants
+* Total Modules
+* Active Plans
+Each KPI card should include:
+* Gradient background
+* Icon
+* Growth percentage
+* Small analytics sparkline
+* Hover animation
+Below KPI cards display:
+1. Monthly Tenant Registrations
+   * Recharts area chart
+   * Last 6 months data
+2. Plan Distribution
+   * Pie chart
+   * Basic / Standard / Premium
+3. Latest Tenant Onboarding Activity
+   * Activity timeline
+   * Avatars
+   * Status badges
+   * Relative timestamps
+4. System Health Widgets
+   * Active users
+   * API requests
+   * Storage usage
+   * Server uptime
+
+Use animated counters and modern dashboard cards.
+====================================
+TENANTS PAGE
+============
+Top section:
+* Large page heading
+* Description text
+Right side:
+* “Create Tenant” button with Plus icon
+Below:
+Long filter/search toolbar containing:
+* Search field
+* All Statuses dropdown
+  * Active
+  * Inactive
+  * Terminated
+* All Plans dropdown
+  * Basic
+  * Standard
+  * Premium
+Use modern filter chips and clean enterprise styling.
+====================================
+TENANTS TABLE
+=============
+Columns:
+* Name
+* Key
+* Plan
+* Timezone
+* Status
+* Actions
+Actions column:
+* Three-dot dropdown menu
+* View
+* Edit
+* Delete
+* Add Plan
+Use Lucide icons for all actions.
+Status badges:
+* Green = Active
+* Gray = Inactive
+* Red = Terminated
+Add pagination and row hover effects.
+Use mock data.
+====================================
+CREATE TENANT FLOW
+==================
+Use beautiful multi-step modal dialogs/cards with progress indicators.
+STEP 1 — BASIC DETAILS
+Fields:
+* Name
+* Key
+* Timezone
+All mandatory.
+Buttons:
+* Cancel
+* Next
+Next button disabled until validation passes.
+====================================
+STEP 2 — ADDRESS DETAILS
+Fields:
+* Label
+* Street
+* City
+* State
+* Zip Code
+* Country
+* Primary Address (checkbox)
+All mandatory.
+Buttons:
+* Cancel
+* Next
+Next disabled until validation passes.
+====================================
+STEP 3 — CONTACT DETAILS
+Fields:
+* Name
+* Email
+* Phone
+* Role
+Buttons:
+* Cancel
+* Create Tenant
+Create Tenant disabled until validation passes.
+Add:
+* Smooth step transitions
+* Progress stepper
+* Form validation
+* Modern inputs
+* Floating labels
+* Success toast notification
+====================================
+MODULES PAGE
+============
+Top section:
+* Large search bar
+* Add Module button on right
+When clicking Add Module:
+Open modern modal card:
+* Module Name
+* Module Code
+* Description
+Buttons:
+* Cancel
+* Create Module
+====================================
+
+# MODULES TABLE
+Columns:
+* Name
+* Status
+* Created
+* Updated
+* Actions
+Mock data:
+* Driver App
+* Dock Management
+* Dock Scheduling
+* Operation Analytics
+Use expandable rows.
+When expanding Driver App:
+Show:
+* Navigation & Routing
+  * Route Optimization
+  * Real-time Tracking
+
+When expanding Dock Management:
+Show:
+* Appointment Scheduling
+Use:
+* Arrow expand icons
+* Nested hierarchy UI
+* Toggle switches for statuses
+Actions:
+* Edit
+* View
+* Delete
+
+====================================
+PLANS PAGE
+==========
+Design premium SaaS pricing UI similar to Stripe or Vercel.
+Create:
+* Basic Plan
+* Standard Plan
+* Premium Plan
+* Custom Enterprise Plan
+Each pricing card should include:
+* Gradient headers
+* Popular badge
+* Pricing
+* Features list
+* Icons
+* CTA button
+* Hover animations
+Custom plan should display:
+* “Contact Sales” button
+Add:
+* Monthly/yearly billing toggle
+* Feature comparison section
+* Modern pricing layout
+
+====================================
+ADMIN USERS PAGE
+================
+Top right:
+* Add User button
+Below:
+* Search bar
+* Filter tabs:
+  * All
+  * Active
+  * Inactive
+====================================
+# ADMIN USERS TABLE
+Columns:
+* Full Name
+* Role
+* Tenant
+* Status
+* Last Login
+* Created Date
+* Actions
+Actions dropdown:
+* Edit Role
+* Deactivate
+Use:
+* User avatars
+* Status pills
+* Role badges
+* Hover animations
+Use mock data.
+====================================
+AUDIT LOGS PAGE
+===============
+Create enterprise audit logging UI.
+Columns:
+* Timestamp
+* Admin User
+* Tenant
+* Action
+* Entity Type
+* Entity
+* Details
+Display realistic mock data.
+Use:
+* Action badges
+* Severity colors
+* Timeline feel
+* Search/filter support
+====================================
+UI/UX REQUIREMENTS
+==================
+The application must feel extremely polished and enterprise-grade.
+Add:
+* Skeleton loaders
+* Empty states
+* Tooltips
+* Dropdown menus
+* Toast notifications
+* Smooth page transitions
+* Card hover animations
+* Glassmorphism panels
+* Responsive design
+* Accessibility support
+* Keyboard navigation
+* Dark mode
+====================================
+DESIGN STYLE
+============
+Visual style:
+* Minimal enterprise SaaS
+* Premium modern UI
+* Spacious layouts
+* Soft shadows
+* Elegant gradients
+* Rounded corners
+* Rich tables
+* High-end dashboards
+Use:
+* Indigo/Violet/Cyan gradients
+* Professional typography
+* Lucide icons throughout
+* Framer Motion animations
+====================================
+OUTPUT REQUIREMENTS
+===================
+Generate:
+* Complete Next.js project structure
+* Reusable components
+* Clean scalable architecture
+* Responsive pages
+* Mock API data
+* Type-safe TypeScript code
+* Production-ready UI components
+* Well-organized codebase
+The generated application should look like a real-world SaaS enterprise admin portal ready for production.

@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "MPORTO TMS"
+version = "1.0.0"
+id = "artifacts/mporto-tms"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22322
+
+[services.development]
+run = "pnpm --filter @workspace/mporto-tms run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mporto-tms", "run", "build" ]
+publicDir = "artifacts/mporto-tms/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22322"
+BASE_PATH = "/"
